@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы клиентов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⭐ Отзывы наших клиентов</h1>
+        <div class="rating-summary">
+            <span class="big-rating">4.8</span>
+            <span class="stars">★★★★★</span>
+            <span class="count">(12 отзывов)</span>
+        </div>
+
+        <div id="reviews-list" class="reviews-grid">
+            <!-- Сюда будут подгружаться отзывы -->
+        </div>
+
+        <button id="show-form-btn" class="btn-primary">➕ Оставить отзыв</button>
+
+        <!-- Форма (скрыта по умолчанию) -->
+        <div id="review-form" class="review-form hidden">
+            <h3>Напишите свой отзыв</h3>
+            <input type="text" id="name" placeholder="Ваше имя" required>
+            <select id="rating">
+                <option value="5">⭐⭐⭐⭐⭐ Отлично</option>
+                <option value="4">⭐⭐⭐⭐ Хорошо</option>
+                <option value="3">⭐⭐⭐ Средне</option>
+                <option value="2">⭐⭐ Плохо</option>
+                <option value="1">⭐ Ужасно</option>
+            </select>
+            <textarea id="text" rows="4" placeholder="Что вам понравилось?"></textarea>
+            <button id="submit-review" class="btn-success">Отправить</button>
+            <button id="cancel-form" class="btn-secondary">Отмена</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
