@@ -3,38 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Отзывы клиентов</title>
+    <title>Braids_NT — Отзывы</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
-        <h1>⭐ Отзывы наших клиентов</h1>
-        <div class="rating-summary">
-            <span class="big-rating">4.8</span>
-            <span class="stars">★★★★★</span>
-            <span class="count">(12 отзывов)</span>
-        </div>
+        <!-- ШАПКА -->
+        <header>
+            <h1>Braids_NT</h1>
+            <p class="subtitle">Отзывы наших гостей</p>
+        </header>
 
-        <div id="reviews-list" class="reviews-grid">
-            <!-- Сюда будут подгружаться отзывы -->
-        </div>
+        <!-- ОСНОВНОЙ БЛОК: слева отзывы, справа форма -->
+        <div class="main-layout">
+            <!-- ЛЕВАЯ КОЛОНКА: список отзывов -->
+            <div class="reviews-section">
+                <div class="rating-block">
+                    <span class="rating-number">4.8</span>
+                    <span class="rating-label">средний рейтинг</span>
+                    <span class="rating-count">12 отзывов</span>
+                </div>
+                
+                <div id="reviews-list" class="reviews-list">
+                    <!-- Сюда подгружаются отзывы -->
+                </div>
+            </div>
 
-        <button id="show-form-btn" class="btn-primary">➕ Оставить отзыв</button>
+            <!-- ПРАВАЯ КОЛОНКА: форма -->
+            <div class="form-section">
+                <div class="form-card">
+                    <h3>Напишите что-нибудь...</h3>
+                    <p class="form-hint">Ваше мнение важно для нас</p>
 
-        <!-- Форма (скрыта по умолчанию) -->
-        <div id="review-form" class="review-form hidden">
-            <h3>Напишите свой отзыв</h3>
-            <input type="text" id="name" placeholder="Ваше имя" required>
-            <select id="rating">
-                <option value="5">⭐⭐⭐⭐⭐ Отлично</option>
-                <option value="4">⭐⭐⭐⭐ Хорошо</option>
-                <option value="3">⭐⭐⭐ Средне</option>
-                <option value="2">⭐⭐ Плохо</option>
-                <option value="1">⭐ Ужасно</option>
-            </select>
-            <textarea id="text" rows="4" placeholder="Что вам понравилось?"></textarea>
-            <button id="submit-review" class="btn-success">Отправить</button>
-            <button id="cancel-form" class="btn-secondary">Отмена</button>
+                    <input type="text" id="name" placeholder="Ваше имя" class="form-input">
+
+                    <div class="stars-group">
+                        <span class="stars-label">Оценка:</span>
+                        <div class="stars-buttons" id="stars-buttons">
+                            <!-- Кнопки 1-10 -->
+                        </div>
+                        <span id="selected-star" class="selected-star">0</span>
+                    </div>
+
+                    <textarea id="text" rows="4" placeholder="Поделитесь впечатлениями..." class="form-input"></textarea>
+
+                    <button id="submit-review" class="btn-submit">Отправить</button>
+                </div>
+            </div>
         </div>
     </div>
 
